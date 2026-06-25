@@ -195,7 +195,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   // Initialisation pour la page login
-  if (currentPage === 'login.html') {
+  if (currentPage === 'index.html') {
     const loginForm = document.getElementById('login-form');
     const signupForm = document.getElementById('signup-form');
 

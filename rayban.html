@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lunette Ray-Ban Vintage Rare - Détails</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background-color: #000;
+      color: #d4af37;
+      padding: 25px 40px;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #d4af37;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 600;
+      font-size: 18px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #d4af37;
+      color: #000;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .product-image {
+      flex: 1 1 350px;
+      max-width: 400px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      cursor: zoom-in;
+      transition: transform 0.3s ease;
+    }
+
+    .product-image:hover {
+      transform: scale(1.05);
+    }
+
+    .product-image img {
+      width: 100%;
+      display: block;
+    }
+
+    .product-details {
+      flex: 1 1 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .product-details h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #000;
+    }
+
+    .rare-label {
+      font-style: italic;
+      color: #d4af37;
+      font-weight: bold;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 25px;
+      color: #111;
+    }
+
+    .description {
+      font-size: 18px;
+      line-height: 1.5;
+      margin-bottom: 40px;
+      color: #444;
+    }
+
+    .btn-buy {
+      background-color: #d4af37;
+      color: #000;
+      border: none;
+      padding: 15px 40px;
+      font-weight: bold;
+      font-size: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      align-self: flex-start;
+      text-transform: uppercase;
+    }
+
+    .btn-buy:hover {
+      background-color: #b99b2c;
+    }
+
+    footer {
+      background-color: #000;
+      color: #d4af37;
+      text-align: center;
+      padding: 25px;
+      margin-top: 80px;
+      font-size: 16px;
+    }
+
+    @media(max-width: 768px) {
+      main {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      .product-image,
+      .product-details {
+        max-width: 100%;
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    luxShop
+  </header>
+  <nav>
+    <a href="projet.html">Accueil</a>
+    <a href="contacter.html">Contact</a>
+    <a href="login.html">Logout</a>
+  </nav>
+
+  <main>
+    <div class="product-image">
+      <img src="https://i.etsystatic.com/40826015/r/il/a52ffd/6860040867/il_1588xN.6860040867_k741.jpg"
+        alt="Ray-Ban Vintage Rare" />
+    </div>
+    <div class="product-details">
+      <h2>Ray-Ban Vintage Rare</h2>
+      <div class="rare-label">Rare</div>
+      <div class="price">Prix : 4890DH</div>
+      <div class="description">
+        Un véritable bijou rétro. Ce modèle Ray-Ban vintage rare incarne la classe intemporelle, destiné aux amateurs de
+        style audacieux et authentique.
+      </div>
+      <button class="btn-buy" onclick="ajouterAuPanier()" data-nom="Lunette rayban Men" data-prix="8796"
+        data-image="https://i.etsystatic.com/40826015/r/il/a52ffd/6860040867/il_1588xN.6860040867_k741.jpg">
+        Acheter maintenant
+      </button>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 luxShop. Tous droits réservés.
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

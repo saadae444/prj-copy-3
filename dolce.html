@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lunette Dolce & Gabbana 1998 - Détails</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background-color: #000;
+      color: #d4af37;
+      padding: 25px 40px;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #d4af37;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 600;
+      font-size: 18px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #d4af37;
+      color: #000;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .product-image {
+      flex: 1 1 350px;
+      max-width: 400px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      cursor: zoom-in;
+      transition: transform 0.3s ease;
+    }
+
+    .product-image:hover {
+      transform: scale(1.05);
+    }
+
+    .product-image img {
+      width: 100%;
+      display: block;
+    }
+
+    .product-details {
+      flex: 1 1 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .product-details h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #000;
+    }
+
+    .rare-label {
+      font-style: italic;
+      color: #d4af37;
+      font-weight: bold;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 25px;
+      color: #111;
+    }
+
+    .description {
+      font-size: 18px;
+      line-height: 1.5;
+      margin-bottom: 40px;
+      color: #444;
+    }
+
+    .btn-buy {
+      background-color: #d4af37;
+      color: #000;
+      border: none;
+      padding: 15px 40px;
+      font-weight: bold;
+      font-size: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      align-self: flex-start;
+      text-transform: uppercase;
+    }
+
+    .btn-buy:hover {
+      background-color: #b99b2c;
+    }
+
+    footer {
+      background-color: #000;
+      color: #d4af37;
+      text-align: center;
+      padding: 25px;
+      margin-top: 80px;
+      font-size: 16px;
+    }
+
+    @media(max-width: 768px) {
+      main {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      .product-image,
+      .product-details {
+        max-width: 100%;
+        flex: 1 1 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    luxShop
+  </header>
+  <nav>
+    <a href="projet.html">Accueil</a>
+    <a href="contacter.html">Contact</a>
+    <a href="login.html">Logout</a>
+  </nav>
+
+  <main>
+    <div class="product-image">
+      <img src="https://i.ebayimg.com/images/g/PrcAAOSwcLxYFA0S/s-l1600.jpg" alt="Lunette Dolce & Gabbana 1998" />
+    </div>
+    <div class="product-details">
+      <h2>Lunette Dolce & Gabbana 1998</h2>
+      <div class="rare-label">Rare</div>
+      <div class="price">Prix : 8976DH</div>
+      <div class="description">
+        Cette lunette vintage Dolce & Gabbana de 1998 incarne un style intemporel et exclusif, parfaite pour les
+        amateurs de pièces rares et élégantes.
+      </div>
+      <button class="btn-buy" onclick="ajouterAuPanier()" data-nom="Lunette Dolce &amp; Gabbana 1998" data-prix="8976"
+        data-image="https://i.ebayimg.com/images/g/PrcAAOSwcLxYFA0S/s-l1600.jpg">
+        Acheter maintenant
+      </button>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 luxShop. Tous droits réservés.
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

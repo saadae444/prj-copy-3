@@ -1,0 +1,101 @@
+body {
+    background-color: #0b0b0b;
+    font-family: 'Georgia', serif;
+    color: #d4af37;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 36px;
+    color: transparent;
+    background: linear-gradient(90deg, #f7d774, #e5b55c, #f7d774);
+    -webkit-background-clip: text;
+    background-clip: text;
+    text-shadow: 0 0 10px rgba(212,175,55,0.4);
+  }
+
+  header p {
+    font-size: 14px;
+    color: #f6e27a;
+    margin-top: 5px;
+    letter-spacing: 0.5px;
+  }
+
+  .form-container {
+    background: #111;
+    padding: 30px;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.3);
+  }
+
+  .form-container h2 {
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #f7d774;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 6px;
+    background: #222;
+    color: #f7d774;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #d4af37;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background-color: #f7d774;
+  }
+
+  .toggle-link {
+    color: #f6e27a;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .message {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #ff5050;
+  }
+
+  .success {
+    color: #7df57d;
+  }

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="Contacter.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Contactez-nous</h1>
+        <p>Nous sommes à votre écoute pour toute question ou demande.</p>
+    </header>
+
+    <main class="contact-form">
+        <form action="Merci.html" method="post">
+            <p>
+                <label for="Nom">Nom</label><br />
+                <input type="text" id="Nom" name="Nom" required />
+            </p>
+            <p>
+                <label for="Prenom">Prénom</label><br />
+                <input type="text" id="Prenom" name="Prenom" required />
+            </p>
+            <p>
+                <label for="Telephone">Téléphone</label><br />
+                <input type="tel" id="Telephone" name="Telephone" />
+            </p>
+            <p>
+                <label for="Email">Email</label><br />
+                <input type="email" id="Email" name="Email" required />
+            </p>
+            <p>
+                <label for="Message">Message</label><br />
+                <textarea id="Message" name="Message" rows="8" required></textarea>
+            </p>
+            <p>
+                <button type="submit" class="btn-submit">Envoyer</button>
+            </p>
+        
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2025 LuxShop. Tous droits réservés.
+    </footer>
+
+</body>
+</html>
+
